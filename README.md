@@ -27,7 +27,7 @@ Do not commit real tokens. Add this locally in `.cursor/mcp.json`:
 {
   "mcpServers": {
     "uol": {
-      "url": "https://YOUR-APP.up.railway.app/mcp",
+      "url": "https://uol-mcp-production.up.railway.app/mcp",
       "headers": {
         "Authorization": "Bearer YOUR_MCP_AUTH_TOKEN"
       }
@@ -35,6 +35,10 @@ Do not commit real tokens. Add this locally in `.cursor/mcp.json`:
   }
 }
 ```
+
+`YOUR_MCP_AUTH_TOKEN` is `MCP_AUTH_TOKEN` in local `.deploy-secrets` (gitignored) and on the Railway service.
+
+This instance currently talks to the **UOL demo** tenant (`https://test.demo.uol.cz/api`). For live Gramodesky accounting, change Railway vars `UOL_API_BASE_URL` / `UOL_API_EMAIL` / `UOL_API_TOKEN` to the production tenant (same values as shop `UOL_API_*`).
 
 ## GramBot (later)
 
